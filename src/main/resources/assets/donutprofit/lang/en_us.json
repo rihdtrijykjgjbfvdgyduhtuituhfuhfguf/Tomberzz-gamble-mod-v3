@@ -1,0 +1,8 @@
+{
+  "key.category.donutprofit.main": "Donut Profit",
+  "key.donutprofit.toggle_profit": "Start / pause profit of the day",
+  "key.donutprofit.reset_profit": "Reset profit of the day",
+  "key.donutprofit.open_settings": "Open settings",
+  "key.donutprofit.win": "Win streak +1",
+  "key.donutprofit.lose": "Reset win streak"
+}

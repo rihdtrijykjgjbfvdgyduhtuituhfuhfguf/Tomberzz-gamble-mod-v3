@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "donutprofit",
+  "version": "1.0.0",
+  "name": "Donut Profit",
+  "description": "Profit of the day, win streak, tax tracking, coloured payment messages and big-payment popups for DonutSMP.",
+  "authors": ["BOB"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["bob.donutprofit.DonutProfit"] },
+  "depends": { "fabricloader": ">=0.19.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
